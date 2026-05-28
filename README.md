@@ -28,5 +28,5 @@
 
 ## Running program
 * 1. Either extract source files, or clone the repository 
-* 2. Make sure that ActorsMovie is placed in designated project directory
+* 2. Make sure that ShortActorsMovies is placed in designated project directory
 * 3. Compile and run Actormovie.java
