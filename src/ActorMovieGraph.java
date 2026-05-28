@@ -1,8 +1,9 @@
 
 import java.util.ArrayList;
-
+//Adjency list implementation of a graph, storing actors as vertices and movies as edges.
+//For this implementation, there is no weight to the edges
 public class ActorMovieGraph implements Graph{
-    private ArrayList<ArrayList<int[]>> list; // int[] = {neighbor, weight}
+    private ArrayList<ArrayList<int[]>> list; 
     public int[] mark;
     private int numEdges;
     public int numVertices;
@@ -11,7 +12,7 @@ public class ActorMovieGraph implements Graph{
     public ActorMovieGraph() {
     	numVertices = 0;
     	numEdges = 0;
-    	mark = new int[60000000];
+    	mark = new int[60000000]; //set to some arbritrary large number to avoid out of bounds error, will only use first 50000000
     	list = new ArrayList<ArrayList<int[]>>();
     	vertices = new ArrayList<String>();
     }

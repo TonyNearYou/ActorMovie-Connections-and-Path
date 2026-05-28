@@ -1,4 +1,5 @@
-
+//Actordistance class used to find distance between an actor and target actor
+//Used in list movies in order to find closest matches to user input
 public class ActorDistance implements Comparable<ActorDistance> {
 	Actor a;
 	int d;

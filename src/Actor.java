@@ -1,5 +1,6 @@
 import java.util.ArrayList;
-
+//Actor class that stores name, id, and list of movies they appear in. 
+//Index is used to keep track of the position in the graph.
 public class Actor {
 	String name;
 	String id;
